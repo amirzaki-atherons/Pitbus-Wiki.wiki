@@ -10,3 +10,8 @@ Pitbus
 
 Root folder
 - Helper classes
+
+## Controller Folder
+
+Web API
+- All related controllers
